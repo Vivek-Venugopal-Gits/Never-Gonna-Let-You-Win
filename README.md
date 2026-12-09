@@ -1,8 +1,6 @@
 # Never Gonna Let You Win 🎯
 ## Basic Details
-### Team Name: Vivek Venugopal's Team
-### Team Members
-- Team Lead: Vivek Venugopal - College of Engineering and Management Puunnapra (Vadackal)
+### Vivek Venugopal
 
 
 ### Project Description
